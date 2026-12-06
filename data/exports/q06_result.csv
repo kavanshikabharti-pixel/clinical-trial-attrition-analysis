@@ -1,0 +1,11 @@
+area_rank,therapeutic_area,total_trials,avg_dropout_rate_percent
+1,Oncology,7851,44.95
+2,Rare Disease,36,33.95
+3,Immunology/Autoimmune,1282,32.35
+4,Hematology,483,31.18
+5,Neurology,1342,29.05
+6,Mental Health,890,27.36
+7,Reproductive/Gynecology,102,25.84
+8,Musculoskeletal,618,24.29
+9,Renal/Urogenital,544,23.6
+10,Dermatology,512,23.04
